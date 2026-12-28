@@ -19,7 +19,9 @@ class VectorStoreConfig {
     @Bean(name = "customVectorStore")
     public VectorStore vectorStore(JedisPooled jedisPooled, EmbeddingModel embeddingModel) {
 
-        return RedisVectorStore.builder(jedisPooled, embeddingModel)
+        VectorStore builder;
+		 
+        builder = RedisVectorStore.builder(jedisPooled, embeddingModel)
                 .indexName("nexacorp_index")
                 .initializeSchema(true)
                 .metadataFields(
@@ -45,6 +47,8 @@ class VectorStoreConfig {
                         RedisVectorStore.MetadataField.text("sourceType")
                 )
                 .build();
+		
+		return builder;
     }
 
     @Bean
