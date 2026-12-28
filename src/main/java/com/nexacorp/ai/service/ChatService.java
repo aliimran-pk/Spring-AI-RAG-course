@@ -20,6 +20,8 @@ public class ChatService {
         String userMessage = request.getMessage();
 
         RetrievalResult retrievalResult = retrievalService.retrieve(userMessage);
+        return null;
+        /*
         String context = buildContext(retrievalResult);
 
         String aiResponse = chatClient.prompt()
@@ -28,6 +30,7 @@ public class ChatService {
                 .call().content();
 
         return new ChatResponse(aiResponse);
+        */
     }
 
     private String buildContext(RetrievalResult retrievalResult) {

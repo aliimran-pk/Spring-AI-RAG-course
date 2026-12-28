@@ -6,7 +6,7 @@ plugins {
 
 group = 'com.nexacorp'
 version = '0.0.1-SNAPSHOT'
-description = 'nexacorp-ai-backend'
+description = 'nexacorp-ai-backend-aws'
 
 java {
     toolchain {
@@ -30,8 +30,9 @@ ext {
 }
 
 dependencies {
+    implementation 'org.springframework.ai:spring-ai-starter-model-bedrock'
+    implementation 'org.springframework.ai:spring-ai-starter-model-bedrock-converse'
     implementation 'org.springframework.boot:spring-boot-starter-web'
-    implementation 'org.springframework.ai:spring-ai-starter-model-openai'
     compileOnly 'org.projectlombok:lombok'
     developmentOnly 'org.springframework.boot:spring-boot-devtools'
     annotationProcessor 'org.projectlombok:lombok'

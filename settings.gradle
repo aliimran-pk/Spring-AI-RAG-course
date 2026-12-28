@@ -4,4 +4,4 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
-rootProject.name = 'nexacorp-ai-backend'
+rootProject.name = 'Spring-AI-RAG-course'
