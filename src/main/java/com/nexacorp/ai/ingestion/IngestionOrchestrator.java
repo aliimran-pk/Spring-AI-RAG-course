@@ -1,14 +1,16 @@
 package com.nexacorp.ai.ingestion;
 
+import java.util.ArrayList;
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
 import com.nexacorp.ai.ingestion.db.DatabaseIngestionService;
 import com.nexacorp.ai.ingestion.model.IngestedDocument;
 import com.nexacorp.ai.ingestion.pdf.PdfIngestionService;
 import com.nexacorp.ai.ingestion.wiki.WikiIngestionService;
-import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Service;
 
-import java.util.ArrayList;
-import java.util.List;
+import lombok.RequiredArgsConstructor;
 
 @Service
 @RequiredArgsConstructor

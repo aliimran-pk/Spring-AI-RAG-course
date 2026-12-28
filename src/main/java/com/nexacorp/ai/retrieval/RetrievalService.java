@@ -38,7 +38,7 @@ public class RetrievalService {
         log.info("Vector store returned {} documents", documents.size());
 
         List<Chunk> chunks = documents.stream()
-                .filter(this::isAllowedByMetadata)
+              //  .filter(this::isAllowedByMetadata)
                 .map(this::toChunk)
                 .sorted(rankingComparator)
                 .collect(Collectors.toList());
